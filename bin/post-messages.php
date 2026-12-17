@@ -202,6 +202,7 @@ try {
 				if ( !$state->try_claim( $message['id'], $occurrence, $message['timezone'] ) ) {
 					break;
 				}
+
 				try {
 					$post_result = $poster->post( $message['text'] );
 				} catch ( Throwable $exception ) {
@@ -222,6 +223,7 @@ try {
 					}
 					break;
 				}
+
 				$state->mark_success( $message['id'], $occurrence, $post_result );
 				$message_failed = false;
 				log_event(

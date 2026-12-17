@@ -1,4 +1,5 @@
 /.env
+/.deploy.env
 /vendor/
 /data/*
 !/data/.gitkeep

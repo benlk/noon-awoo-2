@@ -1,0 +1,11 @@
+# Rsync include patterns, relative to the project root.
+/composer.json
+/composer.lock
+/.env.example
+/README.md
+/LICENSE.txt
+/awoo.bash
+/bin/***
+/src/***
+/config/messages.json.example
+/data/.gitkeep
