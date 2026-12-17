@@ -1,6 +1,8 @@
-# Noon Awoo
+# Noon Awoo 2
 
-A framework-free PHP 8.3 CLI that posts configured RFC 5545 RRULE occurrences to Bluesky.
+A PHP cronjob that posts messages to Bluesky based on Recurrence Rules.
+
+This replaces [an earlier attempt](https://github.com/benlk/noon-awoo) at simple Bluesky posting, which failed because GitHub's cron actions are not reliably scheduled. Unlike that script, this script does require you to have an environment running PHP and `cron` somewhere.
 
 ## Setup
 
