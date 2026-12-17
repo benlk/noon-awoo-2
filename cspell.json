@@ -1,0 +1,48 @@
+// cSpell Settings
+{
+    // Version of the setting file.  Always 0.2
+    "version": "0.2",
+    // language - current active spelling language
+    "language": "en",
+    // words - list of words to be always considered correct
+    "words": [
+        "ACMRU",
+        "analyse",
+        "awoo",
+        "Awoo",
+        "BYDAY",
+        "BYSECOND",
+        "dealerdirect",
+        "DTSTART",
+        "ERRMODE",
+        "EXDATE",
+        "exdates",
+        "Kernighan",
+        "nyholm",
+        "phluesky",
+        "phpcodesniffer",
+        "phpdotenv",
+        "potibm",
+        "RDATE",
+        "rdates",
+        "Ritchie",
+        "rlanvin",
+        "rrule",
+        "rrules",
+        "Squiz",
+        "symfony",
+        "transactionally",
+        "vlucas",
+        "waaaaay",
+        "Wordpressicisms"
+    ],
+    // flagWords - list of words to be always considered incorrect
+    // This is useful for offensive words and common spelling errors.
+    // For example "hte" should be "the"
+    "flagWords": [
+        "hte"
+    ],
+    "ignorePaths": [
+        "cspell.json"
+    ]
+}

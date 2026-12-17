@@ -1,0 +1,63 @@
+{
+  "name": "noon-awoo/bluesky-scheduler",
+  "description": "A framework-free PHP CLI for scheduled Bluesky posts.",
+  "type": "project",
+  "require": {
+    "php": "^8.3",
+    "ext-intl": "*",
+    "ext-json": "*",
+    "ext-pdo": "*",
+    "ext-pdo_sqlite": "*",
+    "nyholm/psr7": "^1.8",
+    "potibm/phluesky": "^0.8",
+    "rlanvin/php-rrule": "^3.0",
+    "symfony/cache": "^7.4",
+    "symfony/http-client": "^7.4",
+    "vlucas/phpdotenv": "^5.8"
+  },
+  "require-dev": {
+	"10up/phpcs-composer": "^3.0",
+    "phpunit/phpunit": "^11.5",
+    "phpstan/phpstan": "^2.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "NoonAwoo\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "NoonAwoo\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit",
+    "dry-run": "php bin/post-messages.php",
+    "lint": [
+		"find bin src tests -name '*.php' -print0 | xargs -0 -n1 php -l",
+		"phpcs -s ."
+	],
+	"lint-fix": [
+		"phpcbf ."
+	],
+	"lint-changed": [
+		"phpcs $(git diff --name-only --diff-filter=ACMRU HEAD | grep \\.php$)"
+	],
+    "analyze": "phpstan analyse",
+    "check": [
+      "@lint",
+      "@analyze",
+      "@test"
+    ]
+  },
+  "config": {
+    "platform": {
+      "php": "8.3.0"
+    },
+    "sort-packages": true,
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true,
+      "php-http/discovery": false
+    }
+  }
+}

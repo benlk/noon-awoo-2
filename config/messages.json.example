@@ -1,0 +1,19 @@
+{
+  "messages": [
+    {
+      "id": "wednesday-noon",
+      "text": "Awoo!",
+      "enabled": true,
+      "timezone": "America/New_York",
+      "recurrence": {
+        "dtstart": "2026-01-07T12:00:00",
+        "rrules": [
+          "FREQ=WEEKLY;BYDAY=WE"
+        ],
+        "rdates": [],
+        "exdates": []
+      },
+      "media": []
+    }
+  ]
+}

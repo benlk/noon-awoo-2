@@ -1,0 +1,10 @@
+/.env
+/vendor/
+/data/*
+!/data/.gitkeep
+!/data/.gitignore
+/cache/
+/logs/
+.phpunit.result.cache
+/config/messages.json
+
