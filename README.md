@@ -2,7 +2,7 @@
 
 A PHP cronjob that posts messages to Bluesky based on Recurrence Rules.
 
-This replaces [an earlier attempt](https://github.com/benlk/noon-awoo) at simple Bluesky posting, which failed because GitHub's cron actions are not reliably scheduled. Unlike that script, this script does require you to have an environment running PHP and `cron` somewhere.
+This replaces [an earlier attempt](https://github.com/benlk/noon-awoo) at simple Bluesky posting, which failed because GitHub's cron actions are not reliably scheduled. Unlike that script, this script does require you to have an environment running PHP and `cron` somewhere, like a cheap VPS or shared host.
 
 ## Setup
 
@@ -90,3 +90,5 @@ This was independently implementable by hand. However, AI usage facilitated addi
 1. Instead of using a plain cronjob script, Copilot made it waaaaay easier to implement the feature-added goal of RRULE-based scheduling of posts.
 2. The tests were entirely Copilot's implementation.
 3. This is not a WordPress project, but I'm using WordPress-style PHP formatting. The `phpcs.xml` file is based on some rules that I had on other projects, but contains some added fixes where Copilot saved time by defining new rules.
+
+Given the heavy use of AI, and the lack of real creative expression in the code aspects of this project, I'm releasing it into the public domain under [CC0](./LICENSE.txt). Take, and eat.
